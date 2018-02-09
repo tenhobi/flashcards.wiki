@@ -17,7 +17,7 @@
 * Lokalizace
 * Unit testy
 * Komentáře ke kurzu a sekcícm, up & down vote 
-* "Oblíbené" kartičky
+* "S tímhle mám problém" kartičky (označení a appka se zaměří na procvičení). Stejně tak by automaticky mohla rozdělovat kartičky na "wrong", "slow right", "fast right" či alternativně "neprocvičeno", "málo procvičeno", "procvičeno".
 * Lajkování kurzů, jen hvězdičky
 * Tagy kurzů
 * Veřejné kurzy na úvodní stránce / vyhledávání
