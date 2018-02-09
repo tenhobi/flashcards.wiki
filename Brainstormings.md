@@ -22,3 +22,5 @@
 * Tagy kurzů
 * Veřejné kurzy na úvodní stránce / vyhledávání
 * Link na kurz, pokud je kurz soukromý, slouží jako vstup (volitelně se schvalováním)
+
+<img width="1863" alt="flashcards" src="https://user-images.githubusercontent.com/36296407/36033821-58fa2be6-0db2-11e8-8b39-4dc1d9b85ee2.png">
