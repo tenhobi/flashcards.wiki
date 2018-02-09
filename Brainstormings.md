@@ -14,3 +14,5 @@
 * Systém motivace uživatele (achievmenty, progress)
 * Po odpovědi odůvodnění správné odpovědi (vysvětlení problematiky, odkaz do materiálu k příslušné sekci) //Pozn. Michal - markup
 * Materiály v markdownu 
+
+![rozvrh](https://user-images.githubusercontent.com/5287596/36030703-87701fe4-0da8-11e8-8835-2995fcacb868.png)
