@@ -16,3 +16,9 @@
 * Materiály v markdownu
 * Lokalizace
 * Unit testy
+* Komentáře ke kartičkám
+* "Oblíbené" kartičky
+* Lajkování kurzů
+* Tagy kurzů
+* Veřejné kurzy na úvodní stránce / vyhledávání
+* Link na kurz, pokud je kurz soukromý, slouží jako vstup
