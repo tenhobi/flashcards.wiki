@@ -4,6 +4,6 @@
 
 ## BI-SP1
 
-* [1st iteration](sp1_iteration_1)
-* [2nd iteration](sp1_iteration_2)
-* [3rd iteration](sp1_iteration_3)
+* [1st iteration](1st-iteration-of-BI-SP1)
+* [2nd iteration](2nd-iteration-of-BI-SP1)
+* [3rd iteration](3rd-iteration-of-BI-SP1)
