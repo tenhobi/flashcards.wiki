@@ -1,7 +1,6 @@
 ## Analytics
 
 * [Code sharing](code_sharing)
-* [First impressions of Flutter & AngularDart](impressions_flutter_angulardart)
 
 ## BI-SP1
 
