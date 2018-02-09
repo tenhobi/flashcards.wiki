@@ -1,6 +1,6 @@
 ## Analytics
 
-* [Code sharing](code_sharing)
+* [Code sharing](Code-sharing-between-AngularDart-and-Flutter)
 
 ## BI-SP1
 
