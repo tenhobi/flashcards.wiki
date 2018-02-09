@@ -21,4 +21,4 @@
 * Lajkování kurzů
 * Tagy kurzů
 * Veřejné kurzy na úvodní stránce / vyhledávání
-* Link na kurz, pokud je kurz soukromý, slouží jako vstup
+* Link na kurz, pokud je kurz soukromý, slouží jako vstup (volitelně se schvalováním)
