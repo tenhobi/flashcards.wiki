@@ -14,3 +14,5 @@
 * Systém motivace uživatele (achievmenty, progress)
 * Po odpovědi odůvodnění správné odpovědi (vysvětlení problematiky, odkaz do materiálu k příslušné sekci) //Pozn. Michal - markup
 * Materiály v markdownu
+* Lokalizace
+* Unit testy
