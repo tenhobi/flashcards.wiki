@@ -1,6 +1,6 @@
 **Brainstorming 9. února 2018**
 
-* Na bázi fleshcards
+* Na bázi flashcards
 * Platforma pro vytvoření kurzů
 * Kurz veřejný, nebo soukromý (s možností invite)
 * Třídění invitenutých uživatelů do “tříd”
