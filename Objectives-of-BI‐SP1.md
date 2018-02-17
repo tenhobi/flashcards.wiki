@@ -1,4 +1,4 @@
-**Brainstorming, 9th February 2018**
+On February 9th 2018, we did an brainstorming about what this app could do at it's starting age. Here you have an summary:
 
 * flashcards-based app
 * platform for creation of courses
