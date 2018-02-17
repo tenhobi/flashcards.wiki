@@ -18,7 +18,6 @@
 * likes/stars/hearts for courses
 * tags for courses
 * public courses will appear at the main page and in search
-
 * UI localization (czech, english, ...)
 * unit tests
 
