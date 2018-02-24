@@ -1,6 +1,6 @@
 # Requirtments
 
-... `#14`
+[#14](https://github.com/tenhobi/flashcards/issues/14)
 
 # Domain model
 
