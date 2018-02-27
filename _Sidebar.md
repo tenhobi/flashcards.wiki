@@ -1,6 +1,6 @@
 ## [Home](Home)
 
-## Analytics
+## Analysis
 
 * [Code sharing](Code-sharing-between-AngularDart-and-Flutter)
 
