@@ -6,7 +6,7 @@
 
 ## BI-SP1
 
-The project started as a part of the BI-SP1 (software team project) course at the [Faculty of Information Technology, CTU](https://fit.cvut.cz/en).
+The project started as a part of a software team project at the [Faculty of Information Technology, CTU](https://fit.cvut.cz/en).
 
 * [Objectives](Objectives-of-BI-SP1)
 
