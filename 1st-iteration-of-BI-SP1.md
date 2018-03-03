@@ -1,3 +1,25 @@
+# Technology selection
+
+We have chosen very untypical technologies for our project. Let's talk a little bit about each technology selection and why we think this is the right technology to use.
+
+## Logic and UI of mobile & web apps
+
+Most people write separate "native" apps for mobile and web applications. At a first look, it might seems like a good desision – it's native, so speedy, right? In fact, the need to write not 2, but 3 or more applications, because Android and iOS has a different native technologies limits the process of developing apps even more. Now you have to write 3 *native* apps for your project. This is simply nonsense.
+
+Another look at this difficulty is a "modern approach" with technologies around webview, as is Cordova project, React Native, Xamarin and much more. This seems very interesting and at a first look, you have all benefits from the web world plus you don't have to write 3 apps for 1 project. But, and this is a huge but, you still work in the browser. The browser slowes your application because of this browser layer and even now in 2018 there is a lot of people with old mobiles which cannot handle those browser mobile apps as well.
+
+We like [Flutter](https://flutter.io), because it's super easy to develop apps with, it's super fast and everything works the same on each mobile device – no difference between Android version 6, Android version 8 or even iOS and this is huge! Flutter is Google's mobile framework focused on UI. I have to say the truth – you cannot controll the mobile API dirrectly, but you can use so-called [platform channels](https://flutter.io/platform-channels) to provide the functionality or data from the native platform language. So no harm. The technology is enjoable, easy to develop with and that's why we have chosen it.
+
+For web application, we have chosen the Dart version of Angular, [AngularDart](https://webdev.dartlang.org/angular). The main benefit is that it's written in Dart, which works well with our chosen mobile framework, so we could do a neat tricks as is sharing a logic (we assume around 70 % of the code) between the mobile and the web. Also Google uses AngularDart for their's big and critical applications like AdWords and AdSense, so it's kind of assurance the project will not be shut down right away.
+
+Both AngularDart and Flutter works on top of [Dart language](https://www.dartlang.org), which is a modern languages developed by Google with delightful flexible tools. The biggest benefit for us is that you just write the code and you don't have to figure out a ton of bugs, it's just work as expected.
+
+## Database
+
+## Task management
+
+## Comunication
+
 # Analysis of business processes
 
 ... [#13](https://github.com/tenhobi/flashcards/issues/13)
