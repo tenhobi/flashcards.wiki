@@ -16,6 +16,8 @@ Both AngularDart and Flutter works on top of [Dart language](https://www.dartlan
 
 ## Database
 
+We have chosen the approach with no server, so creating some regular database would be probably kinda unpleasantly. Because we use another tools from Google, we wanted to try out also one another, [Firebase's Cloud Firestore](https://firebase.google.com/docs/firestore). Cloud Firestore ("the new, scalable, flexible database from Firebase and Google Cloud Platform") is indirect successor, or maybe we should say brother, of [Firebase's Realtime Database](https://firebase.google.com/docs/database). It has a new, more intuitive data model and also features richer, faster queries and scales better than the Realtime Database.
+
 ## Project & task management
 
 From the beggining, this project was supposed to be open-sourced, so our instant choice was [GitHub](https://github.com). GitHub provides the best platform for open-source projects, because it's widely used, has great tools for collaboration such as issues, pull requests, wiki, support for 3rd party apps and much more.
