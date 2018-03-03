@@ -16,7 +16,15 @@ Both AngularDart and Flutter works on top of [Dart language](https://www.dartlan
 
 ## Database
 
-## Task management
+## Project & task management
+
+From the beggining, this project was supposed to be open-sourced, so our instant choice was [GitHub](https://github.com). GitHub provides the best platform for open-source projects, because it's widely used, has great tools for collaboration such as issues, pull requests, wiki, support for 3rd party apps and much more.
+
+We use issues for task management so we don't have to work with another tool. GitHub's issues supports assigning (even to multiple users), labels, milestones and can be closed using commits or pull requests simply by typing magic words like `fixes #7`, `closes #7` etc.
+
+Each issue can have subtasks inside of it, represented as a list of checkboxes, which works nice with global statistics of how much is done.
+
+Another options was [GitLab](https://about.gitlab.com) or [Bitbucket](https://bitbucket.org). GitLab is a really balanced opponent, but some of it's features are prohibited for non-paying users. Bitbucket has free plan only up to 5 users. Disadvantages of both platforms wouldn't be so bad for us, but GitHub is a standard for open-source repositories and it's free, so why not use it.
 
 ## Comunication
 
