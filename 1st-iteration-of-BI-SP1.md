@@ -20,6 +20,10 @@ Both AngularDart and Flutter works on top of [Dart language](https://www.dartlan
 
 ## Comunication
 
+Every team need a platform to comunicate, and the mail, phones or face-to-face meetings are not the way you should go.
+
+Currently there is a really famous app for communication called [Slack](https://slack.com), but it's a lot focused at "pay-to-win" style, so we couldn't do group calls, group video calls etc. And the reason that almost every company uses it to communicate is just not enough. Because of this disadvantages we have chosen to try out [Discord](https://discordapp.com), the communication platform mainly focused at gamers, and it works perfectly for us. Discord is very similar to Slack with a difference that Discord is completely free – video calls, screen sharing, groups etc. included.
+
 # Analysis of business processes
 
 ... [#13](https://github.com/tenhobi/flashcards/issues/13)
