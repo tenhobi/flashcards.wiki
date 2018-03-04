@@ -38,6 +38,14 @@ Currently there is a really famous app for communication called [Slack](https://
 
 ... [#3](https://github.com/tenhobi/flashcards/issues/3)
 
+## Memrise
+
+## Tinycards
+
+## Quizlet
+
+## Duolingo
+
 # Analysis of business processes
 
 ... [#13](https://github.com/tenhobi/flashcards/issues/13)
