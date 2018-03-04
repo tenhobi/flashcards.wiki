@@ -40,7 +40,7 @@ Currently there is a really famous app for communication called [Slack](https://
 
 # Analysis of requirements—uc model
 
-... [#14](https://github.com/tenhobi/flashcards/issues/14)
+Analysis about requirements what "the client" would want us to do in this app.
 
 ## Functional requirements
 
