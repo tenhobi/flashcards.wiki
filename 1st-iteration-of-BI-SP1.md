@@ -179,3 +179,8 @@ Enums description:
 `Rating.type = Course | Comment`
 
 `User.link = List<Tuple<Facebook | Github | Web | ..., link>>`
+
+# Wireframes
+
+... [#28](https://github.com/tenhobi/flashcards/issues/28)
+... [#29](https://github.com/tenhobi/flashcards/issues/29)
