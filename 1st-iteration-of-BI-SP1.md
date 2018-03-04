@@ -62,7 +62,7 @@ The app will be able to create training courses and it's sections. The app will 
 
 ### F2—Using of training courses
 
-The app will provide an interface to use previously created courses in course preview (view with course's informations, list of sections, comments etc.) and training modes ("exam"). Training mode will use the set from one section or a bunch of sections, processes them and create a exam set of cards. The user may be able to choose which type of exam types will be used for the current exam. The user will be also able to rate the course and add a comments.
+The app will provide an interface to use previously created courses in course preview (view with course's informations, list of sections, comments etc.) and training or exam modes. Exam mode will use the set from one section or a bunch of sections, processes them and create a exam set of cards. The user may be able to choose which type of exam types will be used for the current exam. The training mode will be a basic separate mode for learning the expressions and it's definitions. The user will be also able to rate the course and add a comments.
 
 ### F3—Commenting and rating of training courses
 
@@ -134,9 +134,19 @@ The author can tap on add-a-cart button in some section. Then a new window will 
 
 The author can edit a cards's expression and definitions after clicking on edit-this-card button. The process will be almost identical to the creation of a card, except the save button will have different label, i.e. edit.
 
-### UC7—choosing of training types for an exam
+### UC7—choosing of types of an exam
 
-If the user want to practise, they can click on the practise button or custom practise button. If the user clicked on the practise button, all the types of training will be applied. If the user clicked on the custom practise button, a new window will appear with a list of types of practise. Then the user can activate or deactivate any of the types, but at least one must be active or the exam cannot be started.
+If the user want to practise, they can tap on the exam button (custom-exam button) or practise button. If the user tapped on the exam button, all the types for exam will be applied. If the user tapped on the custom-exam button, a new window will appear with a list of types for exam. Then the user can activate or deactivate any of the types, but at least one must be active or the exam cannot be started. 
+
+Basic types for exam:
+
+* type an answer (text input)
+* 1 out of X (radio buttons)
+* true/false (checkboxes)
+* pexeso matching (grid)
+* tinder mode (swiping, true/false with only 1 card, mobile only)
+
+The last button, practise button, will be only turning the cards and answering if the anwer was bad, almost or good.
 
 ### UC8—canceling of an exam
 
