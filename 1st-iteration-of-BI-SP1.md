@@ -4,7 +4,7 @@ We have chosen very atypical technologies for our project. Let's talk a little b
 
 ## Logic and UI of mobile & web apps
 
-Most people write separate "native" apps for mobile and web applications. At first look, it might seems like a good decision — it's native, so speedy, right? In fact, the need to write not 2, but 3 or "different" applications, because Android and iOS has a different native technologies, limits the process of developing apps even more. Now you have to write 3 *native* apps for your project. This is simply nonsense.
+Most people write separate "native" apps for mobile and web applications. At first look, it might seems like a good decision—it's native, so speedy, right? In fact, the need to write not 2, but 3 or "different" applications, because Android and iOS has a different native technologies, limits the process of developing apps even more. Now you have to write 3 *native* apps for your project. This is simply nonsense.
 
 Another look at this difficulty is a "modern approach" with technologies around webview, as in Cordova project, React Native, Xamarin and many more. This seems very interesting and at first look, you have all benefits from the web world plus you don't have to write 3 apps for 1 project. But, and this is a huge but, you still work in the browser. The browser layer slows down your application and even now in 2018 there is a lot of people with old phones which cannot handle those browser mobile apps as well.
 
@@ -16,7 +16,7 @@ Both AngularDart and Flutter works on top of [Dart language](https://www.dartlan
 
 ## Database
 
-We have chosen the approach with no server, so creating a regular database would probably be kind of unpleasantly. Because we use another tools from Google, we wanted to try out one another - [Firebase's Cloud Firestore](https://firebase.google.com/docs/firestore). Cloud Firestore ("the new, scalable, flexible database from Firebase and Google Cloud Platform") is indirect successor, or maybe we should say brother, of [Firebase's Realtime Database](https://firebase.google.com/docs/database). It has a new, more intuitive data model and also features richer, faster queries and scales better than the Realtime Database.
+We have chosen the approach with no server, so creating a regular database would probably be kind of unpleasant. Because we use tools from Google, we wanted to try out one more—[Firebase's Cloud Firestore](https://firebase.google.com/docs/firestore). Cloud Firestore ("the new, scalable, flexible database from Firebase and Google Cloud Platform") is indirect successor, or maybe we should say brother, of [Firebase's Realtime Database](https://firebase.google.com/docs/database). It has a new, more intuitive data model and also features richer, faster queries and scales better than the Realtime Database.
 
 ## Project & task management
 
@@ -58,7 +58,7 @@ Analysis about requirements what "the client" would want us to do in this app.
 
 ### F1—Creating courses
 
-The app will allow users to create courses and its sections. For courses the app will store name, description, tags, author etc., so each course will be findable by multiple arguments from the search tool. Information about course will be entered manually by its author. Each section will have a set of cards, which is a pair of an expression and a list of definitions. The expression may be a text or an image. Definitions will be texts.
+The app will allow users to create courses and their sections. For courses the app will store name, description, tags, author etc., so each course will be findable by multiple arguments from the search tool. Information about course will be entered manually by its author. Each section will have a set of cards, which is a pair of an expression and a list of definitions. The expression may be a text or an image. Definitions will be texts.
 
 ### F2—Using courses
 
@@ -114,7 +114,7 @@ Moderator is the standard user plus they can hide or delete undesirable content.
 
 User can create a new course by tapping on a create-a-new-course button. After that, a new window will appear with a bunch of input fields for name, description etc. After the user fill the inputs correctly, they can save the course as a draft—so it will be visible only to the user—or publish the course. After that the user becomes an author of this course. If the user taps on the discard button, the filled data of this new course will be discarted.
 
-### UC2—editing courses information
+### UC2—editing course's information
 
 publish/unpublish/edit
 
@@ -122,7 +122,7 @@ publish/unpublish/edit
 
 Author can add sections into the course. Tapping on add-a-new-section button will bring up a new window with a bunch of inputs fields for data such as name, description, material etc. After the author fills the inputs correctly, the section can be saved by tapping the publish button. If the author taps on the discard button, the filled data of this new section will be discarted.
 
-### UC4—editing sections information
+### UC4—editing section's information
 
 Author can click on edit-section button, which will open sections edit window. The author can edit data, similar to creation of a section, and tap on edit or discard button which will save or discard the edit.
 
@@ -132,7 +132,7 @@ Author can tap on add-a-cart button. Then a new window will appear with 1-of-x c
 
 ### UC6—editing a card
 
-Author can edit cards expression and definitions after clicking on edit-this-card button. The process will be almost identical to the creation of a card, except the save button will have different label, i.e. edit.
+Author can edit card's expression and definitions after clicking on edit-this-card button. The process will be almost identical to the creation of a card, except the save button will have different label, i.e. edit.
 
 ### UC7—choosing types of an exam
 
@@ -162,9 +162,9 @@ User can rate any comment they see. On each comment, there is a star icon which 
 
 ### UC11—searching for a course
 
-User can search for a course by courses name, description, tags. Every info is inserted into one input. Tags are recognized as a string with a hash as its prefix, other strings are name or description.
+User can search for a course by course's name, description, tags. Every info is inserted into one input. Tags are recognized as a string with a hash as its prefix, other strings are name or description.
 
-### UC12—editation of users profile
+### UC12—editation of user's profile
 
 User can edit their profile (name (nickname), description, link etc.)
 
