@@ -196,11 +196,27 @@ User can search for another user by their name.
 
 ![Domain model](https://user-images.githubusercontent.com/8071168/36635330-25c63a46-19b3-11e8-98b0-89729c7d5ff1.png)
 
+## User
+
+Stores information about users.
+
+| Name     | Description                   | Nullable |
+| ----     | -----------                   | -------- |
+| id       | Unique ID                     | ✗ 	      |
+| googleid | ID from third party auth      | ✗ 	      |
+| nickname | User's nickname               | ✗ 	      |
+| avatar   | Link to user's avatar (image) | ✓ 	      |
+| level    | Level showing user's progress | ✗ 	      | 
+| bio      | Short biography of user       | ✓ 	      |
+| email    | User's email address          | ✗ 	      |
+| links    | List of pairs type (Enum) and link (String), where type is type of service (Custom URL, Facebook, Twitter, etc..) | ✓ |
+
 Enums description:
 
 `Rating.type = Course | Comment`
 
 `User.link = List<Tuple<Facebook | Github | Web | ..., link>>`
+*Deprecated*
 
 # Wireframes
 
