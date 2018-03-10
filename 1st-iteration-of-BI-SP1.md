@@ -202,22 +202,86 @@ Stores information about users.
 
 | Name     | Description                   | Nullable |
 | ----     | -----------                   | -------- |
-| id       | Unique ID                     | ✗ 	      |
-| googleid | ID from third party auth      | ✗ 	      |
-| nickname | User's nickname               | ✗ 	      |
-| avatar   | Link to user's avatar (image) | ✓ 	      |
-| level    | Level showing user's progress | ✗ 	      | 
-| bio      | Short biography of user       | ✓ 	      |
-| email    | User's email address          | ✗ 	      |
+| nickname | User's nickname               | ✗        |
+| avatar   | Link to user's avatar (image) | ✓        |
+| level    | Level showing user's progress | ✗        | 
+| bio      | Short biography of user       | ✓        |
+| email    | User's email address          | ✗        |
 | links    | List of pairs type (Enum) and link (String), where type is type of service (Custom URL, Facebook, Twitter, etc..) | ✓ |
+
+## Course
+
+| Name        | Description                        | Nullable |
+| ----        | -----------                        | -------- |
+| name        | Name of the course                 | ✗        |
+| description | Description of course              | ✓        |
+| material    | Teaching materials for this course | ✓        |
+
+## Section
+
+| Name        | Description                         | Nullable |
+| ----        | -----------                         | -------- |
+| material    | Teaching materials for this section | ✗        |
+
+## Question
+
+Abstract class, contains variables that all sub-classes has in common.
+
+| Name        | Description                   | Nullable |
+| ----        | -----------                   | -------- |
+| definition  | List of choices               | ✗        | 
+| explanation | Explanation of this questinon | ✓        |
+
+### TextQuestion
+
+Question described by text.
+
+| Name          | Description                                        | Nullable |
+| ----          | -----------                                        | -------- |
+| text          | Question text                                      | ✗        |
+| caseSensitive | Sets whether right answer is case sensitive or not | ✗        |
+
+### ImageQuestion
+
+Question described by image.
+
+| Name  | Description    | Nullable |
+| ----  | -----------    | -------- |
+| image | Question image | ✗        |
+
+### SoundQuestion
+
+Question described by sound.
+
+| Name  | Description    | Nullable |
+| ----  | -----------    | -------- |
+| sound | Question sound | ✗        |
+
+## Comment
+
+Comments binded to `[Section](...)` or `[Course](...)` owned by `[User](...)`. Can be rated with `[Rating](...)`.
+
+| Name    | Description        | Nullable |
+| ----    | -----------        | -------- |
+| subject | Subject of comment | ✗        |
+| text    | Body of comment    | ✗        |
+
+## Rating
+
+Rating of `[Course](...)` or `[Comment](...)` owned by `[User](...)`.
+
+| Name    | Description                       | Nullable |
+| ----    | -----------                       | -------- |
+| value   | Value of rating                   | ✗        |
+| type    | Determines what is this binded to | ✗        |
 
 Enums description:
 
 `Rating.type = Course | Comment`
+*Deprecated*
 
 `User.link = List<Tuple<Facebook | Github | Web | ..., link>>`
 *Deprecated*
-
 # Wireframes
 
 ... [#28](https://github.com/tenhobi/flashcards/issues/28)
