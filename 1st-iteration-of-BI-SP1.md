@@ -174,21 +174,21 @@ User can search for another user by their name.
 
 ## Summary UC × F
 
-||F1|F2|F3|F4|F5|F6|
+|  | F1 | F2 | F3 | F4 | F5 | F6 |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-|UC1|✓||||||
-|UC2|✓||||||
-|UC3|✓||||||
-|UC4|✓||||||
-|UC5|✓||||||
-|UC6|✓||||||
-|UC7||✓|||||
-|UC8||✓|||||
-|UC9||✓|✓||||
-|UC10||✓|✓||||
-|UC11||||✓|||
-|UC12|||||✓||
-|UC13||||||✓|
+| UC1 | ✓ |  |  |  |  |  |
+| UC2 | ✓ |  |  |  |  |  |
+| UC3 | ✓ |  |  |  |  |  |
+| UC4 | ✓ |  |  |  |  |  |
+| UC5 | ✓ |  |  |  |  |  |
+| UC6 | ✓ |  |  |  |  |  |
+| UC7 |  | ✓ |  |  |  |  |
+| UC8 |  | ✓ |  |  |  |  |
+| UC9 |  | ✓ | ✓ |  |  |  |
+| UC10 |  | ✓ | ✓ |  |  |  |
+| UC11 |  |  |  | ✓ |  |  |
+| UC12 |  |  |  |  | ✓ |  |
+| UC13 |  |  |  |  |  | ✓ |
 
 # Analytical (domain) model of classes
 
@@ -200,88 +200,85 @@ User can search for another user by their name.
 
 Stores information about users.
 
-| Name     | Description                   | Nullable |
-| ----     | -----------                   | -------- |
-| nickname | User's nickname               | ✗        |
-| avatar   | Link to user's avatar (image) | ✓        |
-| level    | Level showing user's progress | ✗        | 
-| bio      | Short biography of user       | ✓        |
-| email    | User's email address          | ✗        |
-| links    | List of pairs type (Enum) and link (String), where type is type of service (Custom URL, Facebook, Twitter, etc..) | ✓ |
+| name | type | description | nullable |
+|--|--|--|--|
+| nickname | String | User's nickname. | ✗ |
+| avatar | Image | Link to user's avatar (image). | ✓ |
+| level | Integer | Level showing user's progress. | ✗ |
+| bio | String | Short biography of user. | ✓ |
+| email | String | User's email address. | ✗ |
+| links | List<Tuple<Enum, String>> | List of pairs type and link, where the type is type of a service (custom URL, Facebook, Twitter, etc.). | ✓ |
 
 ## Course
-
-| Name        | Description                        | Nullable |
-| ----        | -----------                        | -------- |
-| name        | Name of the course                 | ✗        |
-| description | Description of course              | ✓        |
-| material    | Teaching materials for this course | ✓        |
+| name | type | description | nullable |
+|--|--|--|--|
+| name | String | Name of the course. | ✗ |
+| description | String | Description of the course. | ✓ |
+| material | String | Teaching material for the course. | ✓ |
 
 ## Section
 
-| Name        | Description                         | Nullable |
-| ----        | -----------                         | -------- |
-| material    | Teaching materials for this section | ✗        |
+| name | type | description | nullable |
+|--|--|--|--|
+| material | String | Teaching materials for the section. | ✗ |
 
 ## Question
 
 Abstract class, contains variables that all sub-classes has in common.
 
-| Name        | Description                   | Nullable |
-| ----        | -----------                   | -------- |
-| definition  | List of choices               | ✗        | 
-| explanation | Explanation of this questinon | ✓        |
+| name | type | description | nullable |
+|--|--|--|--|
+| definition | List<String> | List of definitions. | ✗ | 
+| explanation | String | Explanation of the expression. | ✓ |
 
 ### TextQuestion
 
 Question described by text.
 
-| Name          | Description                                        | Nullable |
-| ----          | -----------                                        | -------- |
-| text          | Question text                                      | ✗        |
-| caseSensitive | Sets whether right answer is case sensitive or not | ✗        |
+| name | type | description | nullable |
+|--|--|--|--|
+| text | String | Question's text. | ✗ |
+| caseSensitive | Boolean | Determines if definitions should be considered as case sensitive. | ✗ |
 
 ### ImageQuestion
 
 Question described by image.
 
-| Name  | Description    | Nullable |
-| ----  | -----------    | -------- |
-| image | Question image | ✗        |
+| name | type | description | nullable |
+|--|--|--|--|
+| image | Image | Question's image. | ✗ |
 
 ### SoundQuestion
 
 Question described by sound.
 
-| Name  | Description    | Nullable |
-| ----  | -----------    | -------- |
-| sound | Question sound | ✗        |
+| name | type | description | nullable |
+|--|--|--|--|
+| sound | Sound | Question's sound. | ✗ |
 
 ## Comment
 
 Comments binded to [`Section`](#section) or [`Course`](#course) owned by [`User`](#user-1). Can be rated with [`Rating`](#rating).
 
-| Name    | Description        | Nullable |
-| ----    | -----------        | -------- |
-| subject | Subject of comment | ✗        |
-| text    | Body of comment    | ✗        |
+| name | type | description | nullable |
+|--|--|--|--|
+| subject | String | Subject of the comment. | ✗ |
+| text | String | Body of the comment. | ✗ |
 
 ## Rating
 
 Rating of [`Course`](#course) or [`Comment`](#comment) owned by [`User`](#user-1).
 
-| Name    | Description                       | Nullable |
-| ----    | -----------                       | -------- |
-| value   | Value of rating                   | ✗        |
-| type    | Determines what is this binded to | ✗        |
+| name | type | description | nullable |
+|--|--|--|--|
+| value | String | Value of the rating. | ✗ |
+| type | Enum | Binded entity. | ✗ |
 
 Enums description:
 
-`Rating.type = Course | Comment`
-*Deprecated*
+`Rating.type = Course | Comment` (*deprecated*)
 
-`User.link = List<Tuple<Facebook | Github | Web | ..., link>>`
-*Deprecated*
+`User.link = List<Tuple<Facebook | Github | Web | ..., link>>` (*deprecated*)
 
 # Wireframes
 
