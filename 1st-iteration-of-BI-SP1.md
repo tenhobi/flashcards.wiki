@@ -259,7 +259,7 @@ Question described by sound.
 
 ## Comment
 
-Comments binded to `[Section](...)` or `[Course](...)` owned by `[User](...)`. Can be rated with `[Rating](...)`.
+Comments binded to [`Section`](#section) or [`Course`](#course) owned by [`User`](#user-1). Can be rated with [`Rating`](#rating).
 
 | Name    | Description        | Nullable |
 | ----    | -----------        | -------- |
@@ -268,7 +268,7 @@ Comments binded to `[Section](...)` or `[Course](...)` owned by `[User](...)`. C
 
 ## Rating
 
-Rating of `[Course](...)` or `[Comment](...)` owned by `[User](...)`.
+Rating of [`Course`](#course) or [`Comment`](#comment) owned by [`User`](#user-1).
 
 | Name    | Description                       | Nullable |
 | ----    | -----------                       | -------- |
@@ -282,6 +282,7 @@ Enums description:
 
 `User.link = List<Tuple<Facebook | Github | Web | ..., link>>`
 *Deprecated*
+
 # Wireframes
 
 ... [#28](https://github.com/tenhobi/flashcards/issues/28)
