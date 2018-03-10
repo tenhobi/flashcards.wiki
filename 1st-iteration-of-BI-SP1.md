@@ -192,9 +192,9 @@ User can search for another user by their name.
 
 # Analytical (domain) model of classes
 
-... [#15](https://github.com/tenhobi/flashcards/issues/15)
+[#15](https://github.com/tenhobi/flashcards/issues/15)
 
-![Domain model](https://user-images.githubusercontent.com/8071168/36635330-25c63a46-19b3-11e8-98b0-89729c7d5ff1.png)
+![Domain model](https://user-images.githubusercontent.com/8071168/37209145-65bb09d8-23a4-11e8-97c9-78c7943f4579.png)
 
 ## User
 
