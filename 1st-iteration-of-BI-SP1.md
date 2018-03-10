@@ -204,10 +204,10 @@ Stores information about users.
 |--|--|--|--|
 | nickname | String | User's nickname. | ✗ |
 | avatar | Image | Link to user's avatar (image). | ✓ |
-| level | Integer | Level showing user's progress. | ✗ |
-| bio | String | Short biography of user. | ✓ |
+| level | Integer | User's level. | ✗ |
+| bio | String | Short biography of the user. | ✓ |
 | email | String | User's email address. | ✗ |
-| links | List<Tuple<Enum, String>> | List of pairs type and link, where the type is type of a service (custom URL, Facebook, Twitter, etc.). | ✓ |
+| links | List<Tuple<Enum, String>> | List of pairs—type and link. The type is a type of a service (custom URL, Facebook, Twitter, etc.). The link is a custom URL. | ✓ |
 
 ## Course
 | name | type | description | nullable |
@@ -228,8 +228,8 @@ Abstract class, contains variables that all sub-classes has in common.
 
 | name | type | description | nullable |
 |--|--|--|--|
-| definition | List<String> | List of definitions. | ✗ | 
-| explanation | String | Explanation of the expression. | ✓ |
+| definition | List<String> | List of question's definitions. | ✗ | 
+| explanation | String | Explanation of the question's expression. | ✓ |
 
 ### TextQuestion
 
@@ -258,7 +258,7 @@ Question described by sound.
 
 ## Comment
 
-Comments binded to [`Section`](#section) or [`Course`](#course) owned by [`User`](#user-1). Can be rated with [`Rating`](#rating).
+Comments are binded to [`Section`](#section) or [`Course`](#course) and are owned by specific [`User`](#user-1). Can be rated with [`Rating`](#rating).
 
 | name | type | description | nullable |
 |--|--|--|--|
@@ -267,7 +267,7 @@ Comments binded to [`Section`](#section) or [`Course`](#course) owned by [`User`
 
 ## Rating
 
-Rating of [`Course`](#course) or [`Comment`](#comment) owned by [`User`](#user-1).
+Rating of binded entities such as [`Course`](#course) or [`Comment`](#comment).
 
 | name | type | description | nullable |
 |--|--|--|--|
