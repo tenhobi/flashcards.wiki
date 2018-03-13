@@ -50,30 +50,29 @@ Currently there is a really famous app for communication called [Slack](https://
 
 ... [#13](https://github.com/tenhobi/flashcards/issues/13)
 
-This chapter contains a description of the business processes, which are the most often used and they are the base of the whole application. There were identified 3 main processes:
-  * Creating courses
-  * Using courses
-  * Searching for courses
+This chapter contains a description of the business processes, which are the most often used and they are the base of the whole application. There were identified 2 main processes:
+  1. Using courses
+  2. Creating course
 
 Detail descriptions of each process are a few lines below.
 
-## Creating courses
-
-The app will allow users to create courses and their sections. For courses the app will store name, description, tags, author etc., so each course will be findable by multiple arguments from the search tool. Information about course will be entered manually by its author. Each section will have a set of cards, which is a pair of an expression and a list of definitions. The expression may be a text or an image. Definitions will be texts.
-
-_Image 1 - Creating course process diagram_
-
-## Using courses
+## 1. Using courses
 
 The app will provide an interface to use previously created courses - course overview (courses information, list of sections, comments etc.) and training or exam modes. Exam mode will use set of cards from one or more sections, processes them and create a set of cards for the exam. User will be able to choose which type of cards will be used for the exam. The training mode will be a basic mode for learning the expressions and its definitions. The user will also be able to rate the course and add comments.
 
-_Image 2 - Using course process diagram_
+_Image 1 - Using course process diagram_
 
-## Searching for courses
+### 1.1 Searching for courses
 
 The app will provide search functionality which will search the course by its name, description or its tags. Searching by comments, material or training cards is not required.
 
 _Image 3 - Searching for a course process diagram_
+
+## 2. Creating courses
+
+The app will allow users to create courses and their sections. For courses the app will store name, description, tags, author etc., so each course will be findable by multiple arguments from the search tool. Information about course will be entered manually by its author. Each section will have a set of cards, which is a pair of an expression and a list of definitions. The expression may be a text or an image. Definitions will be texts.
+
+_Image 2 - Creating course process diagram_
 
 # Analysis of requirements—uc model
 
