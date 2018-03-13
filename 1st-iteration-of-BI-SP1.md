@@ -49,6 +49,11 @@ Currently there is a really famous app for communication called [Slack](https://
 # Analysis of business processes
 
 ... [#13](https://github.com/tenhobi/flashcards/issues/13)
+This chapter contains a description of the business processes, which are the most often used and they are the base of the whole application. There were identified 3 main processes:
+  * Creating courses
+  * Using courses
+  * Searching for courses
+Detail descriptions of each process are a few lines below.
 
 # Analysis of requirements—uc model
 
