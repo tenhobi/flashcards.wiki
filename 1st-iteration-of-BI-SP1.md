@@ -58,27 +58,23 @@ But our application will not be built just on turning some cards. There will be 
 
 Detail descriptions of each process are a few lines below.
 
-
-_Image 1 - Main business process_
-
-
 ## Creating courses
 
 The app will allow users to create courses and their sections. For courses the app will store name, description, tags, author etc., so each course will be findable by multiple arguments from the search tool. Information about course will be entered manually by its author. Each section will have a set of cards, which is a pair of an expression and a list of definitions. The expression may be a text or an image. Definitions will be texts.
 
-_Image 2 - Creating course process diagram_
+_Image 1 - Creating course process diagram_
 
 ## Using courses
 
 The app will provide an interface to use previously created courses - course overview (courses information, list of sections, comments etc.) and training or exam modes. Exam mode will use set of cards from one or more sections, processes them and create a set of cards for the exam. User will be able to choose which type of cards will be used for the exam. The training mode will be a basic mode for learning the expressions and its definitions. The user will also be able to rate the course and add comments.
 
-_Image 3 - Using course process diagram_
+_Image 2 - Using course process diagram_
 
 ### Searching for courses
 
 The app will provide search functionality which will search the course by its name, description or its tags. Searching by comments, material or training cards is not required.
 
-_Image 4 - Searching for a course process diagram_
+_Image 3 - Searching for a course process diagram_
 
 # Analysis of requirements—uc model
 
