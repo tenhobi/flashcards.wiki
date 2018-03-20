@@ -54,7 +54,7 @@ The application should help students of elementary school and high school to mak
 
 There is a activity diagram for easier imagination of this process.
 
-_diagram_
+![Image 1 - Study process based on cards system](https://user-images.githubusercontent.com/29426904/37687497-0d32893e-2c9c-11e8-95f4-305723f76652.PNG)
 
 But our application will not be built just on turning some cards. There will be more functions and ways how to work with the cards, which student couldn't do in real life without this application. These functions are explained in one of use cases.
 
