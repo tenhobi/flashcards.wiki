@@ -56,54 +56,7 @@ There is a activity diagram for easier imagination of this process.
 
 _diagram_
 
-## Practise modes
-
-But our application will not be built just on turning some cards. There will be more functions and ways how to work with the cards, which student couldn't do in real life without this application. Between these other functions belong:
-
-### type an answer (text input)
-
-User has to type corectly the answer into a text field. It could be name of some term, so the answer to a definition of the unknown term.
-
-### 1 out of X (radio buttons)
-  
-User has to choose one of a few possible answers. There is only one correct choice here.
-
-### true/false (checkboxes)
-
-User just has to "say", if for example the definition of some term or the expression on the card is true or false. 
-
-### pexeso matching (grid)
-
-User has to match all the cards, which contains correct answer to the question or belongs to each other. For example user will match card with some term to a card with a definition of the term.
-
-### tinder mode (swiping, true/false with only 1 card, mobile only)
-
-_Description_
-   
-All of the functions based on this cards system will be represented by "learning courses". So there were indetified two main business processes, which will be the most often used:
-
-1. Creating courses
-1. Using courses
-
-Detail descriptions of each process are a few lines below.
-
-## Creating courses
-
-The app will allow users to create courses and their sections. For courses the app will store name, description, tags, author etc., so each course will be findable by multiple arguments from the search tool. Information about course will be entered manually by its author. Each section will have a set of cards, which is a pair of an expression and a list of definitions. The expression may be a text or an image. Definitions will be texts.
-
-_Image 1 - Creating course process diagram_
-
-## Using courses
-
-The app will provide an interface to use previously created courses - course overview (courses information, list of sections, comments etc.) and training or exam modes. Exam mode will use set of cards from one or more sections, processes them and create a set of cards for the exam. User will be able to choose which type of cards will be used for the exam. The training mode will be a basic mode for learning the expressions and its definitions. The user will also be able to rate the course and add comments.
-
-_Image 2 - Using course process diagram_
-
-### Searching for courses
-
-The app will provide search functionality which will search the course by its name, description or its tags. Searching by comments, material or training cards is not required.
-
-_Image 3 - Searching for a course process diagram_
+But our application will not be built just on turning some cards. There will be more functions and ways how to work with the cards, which student couldn't do in real life without this application. These functions are explained a few of lines below.
 
 # Analysis of requirements—uc model
 
@@ -111,15 +64,27 @@ Analysis about requirements what "the client" would want us to do in this app.
 
 ## Functional requirements
 
-### F1—Commenting and rating courses
+### F1-Creating courses
+
+The app will allow users to create courses and their sections. For courses the app will store name, description, tags, author etc., so each course will be findable by multiple arguments from the search tool. Information about course will be entered manually by its author. Each section will have a set of cards, which is a pair of an expression and a list of definitions. The expression may be a text or an image. Definitions will be texts.
+
+### F2-Using courses
+
+The app will provide an interface to use previously created courses - course overview (courses information, list of sections, comments etc.) and training or exam modes. Exam mode will use set of cards from one or more sections, processes them and create a set of cards for the exam. User will be able to choose which type of cards will be used for the exam. The training mode will be a basic mode for learning the expressions and its definitions. The user will also be able to rate the course and add comments.
+
+### F3-Searching for courses
+
+The app will provide search functionality which will search the course by its name, description or its tags. Searching by comments, material or training cards is not required.
+
+### F4—Commenting and rating courses
 
 The app will provide a way to comment and rate courses and how to comment their sections. Each user can rate a course or its sections only once, the same goes for comments. Every user will be able to add a comment.
 
-### F2—Managing the user profile
+### F5—Managing the user profile
 
 In the app user will be able to set their username, email, description and a bunch of links (e.g. link to social networks). User will also be able to set specific device related settings.
 
-### F3—Searching for users
+### F6—Searching for users
 
 The app will provide an interface to search a user. User profile will show their name, description, links and courses the user is working on.
 
@@ -184,10 +149,25 @@ If user wants to practise, they can tap on the exam button (custom-exam button) 
 Basic types for exam:
 
 * type an answer (text input)
+
+User has to type corectly the answer into a text field. It could be name of some term, so the answer to a definition of 
+the unknown term.
+
 * 1 out of X (radio buttons)
+
+User has to choose one of a few possible answers. There is only one correct choice here.
+
 * true/false (checkboxes)
+
+User just has to "say", if for example the definition of some term or the expression on the card is true or false. 
+
 * pexeso matching (grid)
+
+User has to match all the cards, which contains correct answer to the question or belongs to each other. For example user will match card with some term to a card with a definition of the term.
+
 * tinder mode (swiping, true/false with only 1 card, mobile only)
+
+
 
 The last button, practise button, will be only turning the cards and answering if the anwer was bad, almost or good.
 
