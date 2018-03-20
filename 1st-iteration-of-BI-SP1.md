@@ -58,9 +58,28 @@ _diagram_
 
 But our application will not be built just on turning some cards. There will be more functions and ways how to work with the cards, which student couldn't do in real life without this application. Between this other functions belong:
 
-  ####1. type an answer (text input)
-         The user have to type corectly the answer into a text field. It could be name of some term, so the 
-         answer to a definition of the unknown term.
+  **1. type an answer (text input)**
+
+       User has to type corectly the answer into a text field. It could be name of some term, so the 
+       answer to a definition of the unknown term.
+
+    2. 1 out of X (radio buttons)
+  
+       User has to choose one of a few possible answers. There is only one correct choice here.
+
+    3. true/false (checkboxes)
+
+       User just has to "say", if for example the definition of some term or the expression on the card is true or 
+       false. 
+
+    4. pexeso matching (grid)
+
+       User has to match all the cards, which contains correct answer to the question or belongs to each other. For 
+       example user will match card with some term to a card with a definition of the term.
+
+    5. tinder mode (swiping, true/false with only 1 card, mobile only)
+  
+       
    
 All of the functions based on this cards system will be represented by "learning courses". So there were indetified two main business processes, which will be the most often used:
 
