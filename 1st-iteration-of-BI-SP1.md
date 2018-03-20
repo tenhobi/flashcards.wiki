@@ -56,7 +56,7 @@ There is a activity diagram for easier imagination of this process.
 
 _diagram_
 
-But our application will not be built just on turning some cards. There will be more functions and ways how to work with the cards, which student couldn't do in real life without this application. These functions are explained a few of lines below.
+But our application will not be built just on turning some cards. There will be more functions and ways how to work with the cards, which student couldn't do in real life without this application. These functions are explained in one of use cases.
 
 # Analysis of requirements—uc model
 
