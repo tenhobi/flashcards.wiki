@@ -57,6 +57,7 @@ There is a activity diagram for easier imagination of this process.
 _diagram_
 
 But our application will not be built just on turning some cards. There will be more functions and ways how to work with the cards, which student couldn't do in real life without this application. Between this other functions belong:
+
   ####1. type an answer (text input)
          The user have to type corectly the answer into a text field. It could be name of some term, so the 
          answer to a definition of the unknown term.
