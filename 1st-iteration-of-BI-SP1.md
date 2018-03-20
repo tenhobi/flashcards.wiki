@@ -48,8 +48,6 @@ Currently there is a really famous app for communication called [Slack](https://
 
 # Analysis of business processes
 
-... [#13](https://github.com/tenhobi/flashcards/issues/13)
-
 The application should help students of elementary school and high school to make studying easier and more efficient. There is a lot of study techniques how to learn things fast. One of them is a technique based on cards system. It works by creating cards with term (name of some historical event or of famous person for example) on the first side and with details about the term on the second side. The student works with these cards like he tries to guess or explain the details of the term to himself and then he turns the card and he finds out if he was right or he wasn't. It also works from the other side, that he wants to guess term of some detailed explanation. There are also some other similar techniques based on cards system. This explanation is just for easy example. The application should support this type of study process.
 
 There is a activity diagram for easier imagination of this process.
