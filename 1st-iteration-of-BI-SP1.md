@@ -165,8 +165,6 @@ User has to match all the cards, which contains correct answer to the question o
 
 * tinder mode (swiping, true/false with only 1 card, mobile only)
 
-
-
 The last button, practise button, will be only turning the cards and answering if the anwer was bad, almost or good.
 
 ### UC8—canceling an exam
