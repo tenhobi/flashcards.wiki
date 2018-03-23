@@ -211,7 +211,7 @@ User can search for another user by their name.
 
 # Analytical (domain) model of classes
 
-![Domain model](https://user-images.githubusercontent.com/8071168/37209145-65bb09d8-23a4-11e8-97c9-78c7943f4579.png)
+![Domain model](https://user-images.githubusercontent.com/8071168/37829216-236591be-2e96-11e8-81fe-796588503972.png)
 
 ## User
 
