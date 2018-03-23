@@ -38,13 +38,49 @@ Currently there is a really famous app for communication called [Slack](https://
 
 ... [#3](https://github.com/tenhobi/flashcards/issues/3)
 
-## Memrise
+## Duolingo
+
+One of the most popular learning apps, which is focused on language learning. The app has a bunch of courses (e.g. Czech to English, English to Czech, English to Russian, ...). Each course has a ton of sections, where is a small amount of words located. Those words can be practised by different methods, such is typing, listening, speaking, one of many choosing etc.
+
+### pros
+
+* learning by playing
+* cute design
+* each section has material
+
+### cons
+
+* courses are not focused at expert level of learning (e.g. they stop at B1/B2)
+* no custom courses
 
 ## Tinycards
 
+Flashcards by Duolingo. This app is not mainly focused on language learning, but you can find there almost any topic–chemistry, animals, math, ... The style of the app is simplified in comparation with Duolingo and the learning types are more less only rotation of cards, or choosing the right one from selection.
+
+### pros
+
+* custom courses
+* simplified
+
+## Memrise
+
+Memrise is very similar to Duolingo and Tinycards. The app is a game, where you have to plant seeds of knowledge to grow a wisdom.
+
+### pros
+
+* practise with sounds
+* practise with videos
+* custom curses
+* study groups
+
 ## Quizlet
 
-## Duolingo
+Quizlet seems like very simply app, but in fact, most of the courses are focused on mapping some parts of image. So it's like combination of Tinycards and clicking on specific part of picture.
+
+### pros
+
+* interesting concept with interactive images
+* visual learning
 
 # Analysis of business processes
 
