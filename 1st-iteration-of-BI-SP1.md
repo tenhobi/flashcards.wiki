@@ -36,8 +36,6 @@ Currently there is a really famous app for communication called [Slack](https://
 
 # Analysis of alternative applications
 
-... [#3](https://github.com/tenhobi/flashcards/issues/3)
-
 ## Duolingo
 
 One of the most popular learning apps, which is focused on language learning. The app has a bunch of courses (e.g. Czech to English, English to Czech, English to Russian, ...). Each course has a ton of sections, where is a small amount of words located. Those words can be practised by different methods, such is typing, listening, speaking, one of many choosing etc.
