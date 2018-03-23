@@ -299,5 +299,37 @@ Enums description:
 
 # Wireframes
 
+One of the goal of this iteration is to think about user interface, or rather about the structure. Therefore in this chapter there are some basic concepts, which will for sure will not be final, but they play well its game in presenting the basic idea of what we might do.
+
+## Web
+
+The mobile view contains a navbar and under that some content view. In the navbar, there will be links to other pages and optionaly some hover-opening window with quick settings, like language, theme etc. There is also option for making whole settings screen in case we will need a lot of settings.
+
+### Courses list page
+
+On this page, which will be—probably—the main page of the web app, there is a scrollable list of courses the user can tap on and use them.
+
+![image](https://user-images.githubusercontent.com/5287596/37820989-a8017bfe-2e82-11e8-9fa8-794ee35d3610.png)
+
+### Course page
+
+The course has a material, which is a markdown text, which contains description for the course. We can thing of it as education text.
+
+![image](https://user-images.githubusercontent.com/5287596/37821163-345aa2ec-2e83-11e8-8a8e-b7a6078457f3.png)
+
+The course also have a list of sections, which make groups for cards.
+
+![image](https://user-images.githubusercontent.com/5287596/37821336-9b8fae6c-2e83-11e8-9bfc-601972f31084.png)
+
+### User profile
+
+There is nothing surprising here. The user avatar, description, ... and also a list of courses created by this user.
+
+![image](https://user-images.githubusercontent.com/5287596/37821440-db5e1a10-2e83-11e8-8243-fef4d5edcdee.png)
+
+## Mobile
+
 ... [#28](https://github.com/tenhobi/flashcards/issues/28)
-... [#29](https://github.com/tenhobi/flashcards/issues/29)
+
+
+
