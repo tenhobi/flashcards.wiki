@@ -1,3 +1,15 @@
+# Points from iterations
+
+|  | 1st | 2nd | 3rd | summary |
+|:--:|:--:|:--:|:--:|:--:|
+| Jan Bittner | 23 (+8) | – | – | **23** |
+| Dan Balarin | 13 (-2) | – | – | **13** |
+| Vojtěch Dalecký | 13 (-2) | – | – | **13** |
+| Michal Drabina | 13 (-2) | – | – | **13** |
+| Dominik Stasiowski | 13 (-2) | – | – | **13** |
+
+# Objectives
+
 On February 9th 2018, we did a brainstorming about what this app should be able to do at its early versions. Here is a summary of what we wanna do with this application in BI-SP1:
 
 * flashcards-based app
