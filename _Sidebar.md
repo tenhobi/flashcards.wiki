@@ -8,7 +8,7 @@
 
 The project started as a part of a software team project at the [Faculty of Information Technology, CTU in Prague](https://fit.cvut.cz/en).
 
-* [Objectives](Objectives-of-BI-SP1)
+* [Summary](Summary-of-BI-SP1)
 
 For the purpose of this course, we have to produce some content for each iteration.
 
