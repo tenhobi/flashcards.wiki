@@ -1,3 +1,15 @@
+Links & reminders about what to write:
+
+- https://www.dartlang.org/dart-2
+- https://webdev-dartlang-org-dev.firebaseapp.com/tools/build_runner
+- https://medium.com/flutter-io/https-medium-com-flutter-io-announcing-flutters-beta-2-c85ba1557d5e
+- gitter—flutter, angular, dart
+- firebase auth (google), database
+- pain of i18n
+- awesome design and share power of BLoC & APIs
+
+---
+
 # What we have learned
 
 1) vlastnosti (proměnné)
