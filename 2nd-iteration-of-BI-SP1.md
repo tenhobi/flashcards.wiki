@@ -4,6 +4,8 @@
 
 In the meantime of our development, [Dart 2](https://www.dartlang.org/dart-2) was released for Flutter, [new build tools](https://webdev-dartlang-org-dev.firebaseapp.com/tools/build_runner) was released and with all that, also Flutter went [from alpha to beta version](https://medium.com/flutter-io/https-medium-com-flutter-io-announcing-flutters-beta-2-c85ba1557d5e).
 
+Also, there is a new AngularDart v5, which works on top of the new build tools, has a new concepts of routing, bootstraping app etc. A lot of things works now through "templates", which are generated files from your code. It's very different from previous version, but I see what authors wanna do. And I kinda like the approach they have.
+
 That is a huge breach in our study and in our work. The progress is good, but the adaptation is not always as fast as we would like it to be.
 
 ## Support from Dart world on Gitter 
@@ -82,7 +84,13 @@ TL;DR
 
 On aplications start, the app logo animates and user can login into the app using the Google account. If user have already used our application, the login process is done silently.
 
+### mobile
+
 <img src="https://user-images.githubusercontent.com/5287596/39065395-fbcb5402-44d1-11e8-9191-2a0bb9cb664a.png" width="300">
+
+### web
+
+![](https://user-images.githubusercontent.com/5287596/39070727-c9d80d6a-44e4-11e8-9d3a-2a341ad78271.png)
 
 ## Main screen
 
@@ -92,8 +100,14 @@ The main screen contains 3 tabs which filters courses:
 2. courses created by me
 3. all courses sorted by popularity
 
+### mobile
+
 <img src="https://user-images.githubusercontent.com/5287596/39065137-210297ae-44d1-11e8-8172-4afafe47b6e9.png" width="300">
 <img src="https://user-images.githubusercontent.com/5287596/39065138-211cc9b2-44d1-11e8-8b1a-c9af9bdbb1f7.png" width="300">
+
+### web
+
+![](https://user-images.githubusercontent.com/5287596/39070686-9481f4aa-44e4-11e8-932a-95dc3c3a9658.png)
 
 ## Navigation
 
@@ -111,10 +125,16 @@ On search screen, user can filter courses and find the desirable one by it's nam
 
 The courses contains description, sections, materials and sets of playing cards.
 
+### mobile
+
 <img src="https://user-images.githubusercontent.com/5287596/39065141-216da436-44d1-11e8-87a2-87d89ab32d4a.png" width="300">
 <img src="https://user-images.githubusercontent.com/5287596/39065143-21851a6c-44d1-11e8-9916-b7c0ea4a6b89.png" width="300">
 <img src="https://user-images.githubusercontent.com/5287596/39065144-219f9f72-44d1-11e8-8f2a-815000107501.png" width="300">
 <img src="https://user-images.githubusercontent.com/5287596/39065145-21cea0a6-44d1-11e8-9792-bf0ef14d1025.png" width="300">
+
+### web
+
+![](https://user-images.githubusercontent.com/5287596/39070688-949d26da-44e4-11e8-8996-94ee6fff68de.png)
 
 ## About screen
 
