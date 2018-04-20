@@ -41,6 +41,10 @@ The Flutter has a interesting concept and we have to follow it's cycle to keep e
 5) `_build*` methods—methods which returns widgets and are used as shortcuts of `build()` methods
 6) other methods
 
+Unlike of Angular, in Flutter there is no globally managed state of widgets, which means, that every change (rebuild) of widget has to be manually called by programmer. This is a big speed improvement. Also, there are two types of widgets—`StatelessWidget` ("const"/"final" widgets; simply widgets with no state updates) and `StatefullWidget` which can change state by calling `setState(() { ... })` method.
+
+The concept is something now, for us, web and console app developers. But we used to it pretty quickly. We had no chance, to be honest—if you do it wrong, it will not work.
+
 ### `initState()`
 
 Initialization method, somehow similar to constructor.
