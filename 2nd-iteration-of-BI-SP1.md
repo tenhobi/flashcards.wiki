@@ -172,3 +172,8 @@ About screen informs user about our app, our development, provides a bunch of us
 
 <img src="https://user-images.githubusercontent.com/5287596/39065146-21e699a4-44d1-11e8-85d5-023632a757bc.png" width="300">
 
+## Licenses screen
+
+You can get to the Licenses screen from the About screen. This screen is automatically generated.
+
+<img src="https://user-images.githubusercontent.com/5287596/39082384-b83034b6-4552-11e8-8516-9c30eec77973.png" width="300">
