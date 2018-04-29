@@ -2,11 +2,11 @@
 
 |  | 1st | 2nd | 3rd | summary |
 |:--:|:--:|:--:|:--:|:--:|
-| Jan Bittner | 23 (+8) | – | – | **23** |
-| Dan Balarin | 13 (-2) | – | – | **13** |
-| Vojtěch Dalecký | 13 (-2) | – | – | **13** |
-| Michal Drabina | 13 (-2) | – | – | **13** |
-| Dominik Stasiowski | 13 (-2) | – | – | **13** |
+| Jan Bittner | 23 (+8) | 15 (+0) | – | **38** |
+| Dan Balarin | 13 (-2) | 18 (+3) | – | **31** |
+| Vojtěch Dalecký | 13 (-2) | 14 (-1) | – | **27** |
+| Michal Drabina | 13 (-2) | 14 (-1) | – | **27** |
+| Dominik Stasiowski | 13 (-2) | 14 (-1) | – | **27** |
 
 # Objectives
 
