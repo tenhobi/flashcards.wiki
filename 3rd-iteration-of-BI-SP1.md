@@ -2,6 +2,11 @@
 
 ... What about code sharing successes/fails to https://github.com/tenhobi/flashcards/wiki/Code-sharing-between-AngularDart-and-Flutter
 
+write about:
+
+- https://github.com/brianegan/flutter_architecture_samples
+- AngularDart v5
+
 # Deployment
 
 # Design model of classes
