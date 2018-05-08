@@ -6,6 +6,8 @@ write about:
 
 - https://github.com/brianegan/flutter_architecture_samples
 - AngularDart v5
+- Google Play release
+  - first beta not working
 
 # Deployment
 
