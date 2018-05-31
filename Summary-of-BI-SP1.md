@@ -1,3 +1,4 @@
+<!--
 # Points from iterations
 
 |  | 1st | 2nd | 3rd | summary |
@@ -7,6 +8,8 @@
 | Vojtěch Dalecký | 13 (-2) | 14 (-1) | – | **27** |
 | Michal Drabina | 13 (-2) | 14 (-1) | – | **27** |
 | Dominik Stasiowski | 13 (-2) | 14 (-1) | – | **27** |
+
+-->
 
 # Objectives
 
