@@ -1,7 +1,8 @@
-TODO:
+TBA
 
-* fix bugs and new version changes
-* profile detail
+Plans for this iteration:
+
+* apply the new version changes, fix found bugs
+* add profile detail screen
 * enhance the search so it's not in a separate route
-* add own Theme pallete
-
+* add own Theme pallete (using values directly is not good for later changes)
