@@ -1,19 +1,3 @@
-TBA
-
-Plans for this iteration:
-
-* apply the new version changes, fix found bugs
-* add profile detail screen
-* enhance the search so it's not in a separate route
-* add own Theme pallete (using values directly is not good for later changes)
-
---
-
-* how we upgraded and generated debug sha1 key
-
-
---- --- ---
-
 # What we have learned
 
 ## Set up of Android projects is grrr!
@@ -35,6 +19,8 @@ Because we use some Google services like sign in and Firebase, we need to add a 
 New stable major versions of Dart, Flutter and AngularDart was released, so we have done some updates. For example, from the language itself, now the `new` and `const` keywords can be omitted, which is good for Flutter.
 
 In the Flutter and AngularDart version, they are just some api changes etc. We have already used the beta versions previously, so no big deal.
+
+We have also fixed some bugs and found another one, so there will be still a lot of fixing.
 
 ## User profile
 
