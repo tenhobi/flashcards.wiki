@@ -1,1 +1,1 @@
-TBA
+Part of [3rd iteration](https://github.com/tenhobi/flashcards/wiki/3rd-iteration-of-BI-SP2).
